@@ -1,0 +1,11 @@
+[
+{
+"Name": "Corona"
+"cls": "2"
+},
+{
+"Name": "lockdown"
+"cls": "3"
+}
+
+]
